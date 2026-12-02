@@ -1,0 +1,99 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>Daily Digest - 2026-12-03</title><style>
+:root {
+    color-scheme: light dark;
+    --bg: #f7f7f8;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --muted: #5b5f66;
+    --border: #e3e4e7;
+    --accent: #2f5fd8;
+    --callout-bg: #eef2fd;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #14151a;
+        --surface: #1c1e24;
+        --text: #eceef1;
+        --muted: #9aa0aa;
+        --border: #2c2f37;
+        --accent: #7ea1ff;
+        --callout-bg: #1f2740;
+    }
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 2.5rem 1.25rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+}
+main {
+    max-width: 42rem;
+    margin: 0 auto;
+}
+header { margin-bottom: 2rem; }
+h1 { font-size: 1.5rem; margin: 0 0 0.25rem; }
+.subtitle { color: var(--muted); font-size: 0.9rem; margin: 0; }
+nav.back { margin-bottom: 1.5rem; }
+nav.back a { color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+nav.back a:hover { text-decoration: underline; }
+article.digest-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.25rem;
+}
+.badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--callout-bg);
+    border-radius: 999px;
+    padding: 0.2rem 0.65rem;
+    margin-bottom: 0.6rem;
+}
+article.digest-item h2 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+article.digest-item p { margin: 0 0 0.75rem; color: var(--text); }
+.why-it-matters {
+    background: var(--callout-bg);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 0.92rem;
+}
+.why-it-matters strong { color: var(--accent); }
+.sources {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+.sources a { color: var(--muted); margin-right: 0.75rem; }
+.sources a:hover { color: var(--accent); }
+.empty {
+    color: var(--muted);
+    text-align: center;
+    padding: 3rem 1rem;
+}
+ul.archive { list-style: none; margin: 0; padding: 0; }
+ul.archive li {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-radius: 8px;
+    margin-bottom: 0.6rem;
+}
+ul.archive a {
+    display: block;
+    padding: 0.85rem 1.1rem;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+}
+ul.archive a:hover { color: var(--accent); }
+</style></head><body><main><nav class='back'><a href='index.html'>&larr; Archive</a></nav><header><h1>Daily Digest</h1><p class='subtitle'>2026-12-03</p></header><article class='digest-item'><span class='badge'>engineering</span><h2>Amazon Drops Ergo: A Massive 1.1T Open-Weight MoE Model for Agentic Coding</h2><p>Amazon has released Ergo, a 1.1 trillion parameter Mixture-of-Experts (MoE) model with open weights, specifically tuned for agentic coding tasks. The model joins a growing field of large-scale open models aimed at autonomous software engineering agents rather than simple chat completion.</p><p class='why-it-matters'><strong>Why it matters:</strong> As an AI Engineer working with LLM applications and ServiceNow, open-weight agentic coding models like Ergo could expand your options for building or fine-tuning autonomous engineering agents without relying solely on closed APIs—directly relevant to your path toward becoming an AI Application Engineer.</p><div class='sources'><a href='https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/'>source 1</a></div></article><article class='digest-item'><span class='badge'>engineering</span><h2>Qwen Launches Full-Duplex Voice Model That Talks While Agents Work in the Background</h2><p>Alibaba&#x27;s Qwen team released Qwen-Audio-3.1-Live, a full-duplex voice model capable of natural, two-way spoken conversation while background agents continue executing tasks simultaneously—bridging real-time voice interaction with asynchronous agent execution.</p><p class='why-it-matters'><strong>Why it matters:</strong> For AI application engineering, full-duplex voice models hint at a future UX pattern where conversational interfaces can run in parallel with long-running agentic workflows—useful inspiration for designing more natural interaction layers on top of LLM-powered enterprise tools like ServiceNow.</p><div class='sources'><a href='https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/'>source 1</a></div></article><article class='digest-item'><span class='badge'>engineering</span><h2>2026&#x27;s Top AI Gateways Ranked: Bifrost, Portkey, LiteLLM and More</h2><p>A roundup ranks the ten best AI gateway tools for 2026, including Bifrost, Portkey, LiteLLM, Kong, and nexos.ai, comparing them on routing, observability, cost control, and multi-provider LLM orchestration capabilities.</p><p class='why-it-matters'><strong>Why it matters:</strong> Choosing the right AI gateway is a practical infrastructure decision for anyone building production LLM applications—directly applicable to architecting scalable, multi-model systems in your ServiceNow/LLM engineering work.</p><div class='sources'><a href='https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/'>source 1</a></div></article><article class='digest-item'><span class='badge'>engineering</span><h2>New Tool &#x27;e2e&#x27; Lets You Run Agent Test Steps Through Your Own Claude Code or Codex Login</h2><p>A new testing tool called e2e enables developers to run end-to-end agent test steps using their own Claude Code or Codex credentials via the Agent Communication Protocol (ACP), streamlining agentic coding workflow validation.</p><p class='why-it-matters'><strong>Why it matters:</strong> Robust testing frameworks for coding agents are essential as you build and validate LLM-driven automation—this tool could help you create more reliable test pipelines for agentic features in your own projects.</p><div class='sources'><a href='https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global'>source 1</a></div></article><article class='digest-item'><span class='badge'>engineering</span><h2>Keeping AI Coding Agents&#x27; Code Intelligence Fresh: New Approaches to Avoid Stale Repo Rules</h2><p>An InfoQ presentation addresses the challenge of &#x27;stale code intelligence&#x27; in AI coding agents, exploring techniques to keep repository rules and contextual understanding up to date as codebases evolve.</p><p class='why-it-matters'><strong>Why it matters:</strong> This is directly relevant to maintaining accuracy and reliability in any LLM-powered coding assistant or agent you build or deploy, helping avoid degraded performance as your codebase or ServiceNow configurations change over time.</p><div class='sources'><a href='https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global'>source 1</a></div></article></main></body></html>
